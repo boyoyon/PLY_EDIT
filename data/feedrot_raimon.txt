@@ -1,0 +1,39 @@
+d all
+p clear
+p feedrot 0 0 0 12
+p feedrot 0 90/4 0 4
+p feedrot 0 0 0 10
+p feedrot 0 90/4 0 4
+p feedrot 0 0 0 20
+p feedrot 0 90/4 0 4
+p feedrot 0 0 0 24
+p feedrot 0 90/4 0 4
+p feedrot 0 0 0 34
+p feedrot 0 90/4 0 4
+p feedrot 0 0 0 24
+p feedrot 0 -90/4 0 4
+p feedrot 0 0 0 34
+p feedrot 0 -90/4 0 4
+p feedrot 0 0 0 24
+p feedrot 0 -90/4 0 4
+p feedrot 0 0 0 20
+p feedrot 0 -90/4 0 4
+p feedrot 0 0 0 10
+p feedrot 0 -90/4 0 4
+p feedrot 0 0 0 12
+
+p decimate
+
+section polygon 30 0.04
+p polyline
+surface p 0 -1 2
+
+c pink
+
+p pop -1
+-lid -1 sphere
+p pop 0
+lid 1 sphere
+
+c default
+
