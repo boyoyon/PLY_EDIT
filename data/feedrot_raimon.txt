@@ -35,5 +35,6 @@ p pop -1
 p pop 0
 lid 1 sphere
 
+p clear
 c default
 
