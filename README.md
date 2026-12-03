@@ -35,7 +35,7 @@
 <h3>更新項目</h3>
 <p>
 飽きもせずクラインの壺(クライン面の誤訳らしいけど･･･)を作った。<br>
-相変わらず陥入口が塞がれた不完全場･･･<br>
+相変わらず陥入口が塞がれた不完版･･･<br>
 python src\PLY_interactive.py<br>
 l data\feedrot_klein.txt<br>
 </p>
