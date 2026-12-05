@@ -1,0 +1,22 @@
+d all
+p clear
+p feedrot 0 0 0 200
+p feedrot 0 1 0 270
+p feedrot 0 -1 0 90
+section polygon 100 0.3
+p polyline
+p curve np.linspace(2,1,561) T T T
+p2 s p
+sideAA p 0 -1 2
+p pop 0
+p s 1 0.5 0.5 2
+p2 reverse p
+surface p 0 -1 2
+p s 0 1 1 2
+sideAA p 0 -1 2
+merge
+save klein_back.ply
+
+
+
+
