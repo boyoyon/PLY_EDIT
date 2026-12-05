@@ -41,6 +41,12 @@ l data\feedrot_klein.txt<br>
 </p>
 <img src="images/feedrot_klein.gif">
 <p>
+陥入口(自己交差面)を雑に削除した。<br>
+自己交差面を覆うように球を配置し、AIモードに作ってもらったメッシュを引き算するスクリプトで自己交差面を削除した。<br>
+球の配置が雑なのと、メッシュを再分割せずに削除しているのでバリが残る。
+</p>
+<img src="images/delete_self_intersection.svg">
+<p>
 ユーチューブで点群が右回りか？左回りか？みたいな動画をよく目にするので作ってみた。    
 </p>
 <p>
