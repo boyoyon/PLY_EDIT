@@ -1,0 +1,29 @@
+d all
+p clear
+p feedrot 0 0 0 200
+p feedrot 0 1 0 270
+p feedrot 0 -1 0 90
+p feedrot 0 0 0 85
+section polygon 100 0.3
+p polyline
+
+p curve np.linspace(2,1,646) T T T
+p2 s p
+
+sideA p 0 -1 2
+
+p clear
+p 0 0 0.15
+p r 0 -180/30 0 31
+p2 p2p
+p t 0 0 0.45
+p r 3.6 0 0 100
+p2 transpose
+
+sideA p 0 -1 2
+
+c default
+p clear
+
+merge
+save klein2_front.ply
