@@ -1,0 +1,15 @@
+d all
+p clear
+p feedrot 0 0 0 200
+p feedrot 0 1 0 270
+p feedrot 0 -1 0 90
+p feedrot 0 0 0 85
+section polygon 100 0.3
+p polyline
+
+p curve np.linspace(0,1,646) ((1-T)**10)*T*50+0.5 ((1-T)**10)*T*50+0.5 ((1-T)**10)*T*50+0.5
+
+p2 s p
+sideA pE 0 -1 2
+
+p clear
