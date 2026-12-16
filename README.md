@@ -66,6 +66,7 @@ l data\feedrot_klein.txt<br>
 　　l　cap.npy<br>
 　　surface　p　1　-1　2<br>
 　　merge<br>
+　　normals<br>
 　　save klein4.ply
 </p>
 <img src="images/klein4.png">
