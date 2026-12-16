@@ -60,7 +60,7 @@ l data\feedrot_klein.txt<br>
 　　l  klein4_front_subtracted.ply<br>
 　　l  klein4_back_subtracted.ply<br>
 　(4) 管の始端と終端で円環が180°回転してうまくつながらないので、<br>
-　　　キャップを別スクリプトせ作成することにした。<br>
+　　　キャップを別スクリプトで作成することにした。<br>
 　　python　src\create_cap_for_feedrot_klein4.py　p0.npy　p_1.npy<br>
 　　・p0.npy、p_1.npy は (1)で作られる。<br>
 　　l　cap.npy<br>
