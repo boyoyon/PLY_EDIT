@@ -1,0 +1,23 @@
+d all
+p clear
+p feedrot 0 0 0 200
+p feedrot 0 1 0 270
+p feedrot 0 -1 0 90
+p feedrot 0 0 0 85
+section polygon 100 0.3
+p polyline
+
+p curve np.linspace(6,-18,646) 1/(1+np.exp(-T))*1.5+0.5 1/(1+np.exp(-T))*1.5+0.5 1/(1+np.exp(-T))*1.5+0.5 
+
+p2 s p
+sideA p 0 -1 2
+
+save klein4_front.ply
+
+p pop 0
+p SAVE p0.npy
+
+p pop -1
+p SAVE p_1.npy
+
+
