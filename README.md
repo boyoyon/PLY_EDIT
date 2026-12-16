@@ -49,18 +49,25 @@ l data\feedrot_klein.txt<br>
 <p>
 ・src\subtract_mesh.pyを実行すると裏の色が表の色と同じになってしまう件の(暫定)対応<br>
 　　python  src\PLY_interactive.py<br>
-　表だけのクラインの壺を作って穴をあける<br>
-　　l  data\feedrot_klein_front.txt<br>
-　　python src\subtract_mesh.py  klein_front.ply  data\ball.ply<br>
-　裏だけのクラインの壺を作って穴をあける<br>
-　　l  data\feedrot_klein_back.txt<br>
-　　python  src\subtract.py  klein_back.ply  data\ball.ply<br>
-　マージする<br>
+　(1) 表だけのクラインの壺を作って穴をあける<br>
+　　l  data\feedrot_klein4_front.txt<br>
+　　python src\subtract_mesh.py  klein4_front.ply  data\ball4.ply<br>
+　(2) 裏だけのクラインの壺を作って穴をあける<br>
+　　l  data\feedrot_klein4_back.txt<br>
+　　python  src\subtract.py  klein4_back.ply  data\ball4.ply<br>
+　(3) 穴をあけたオモテとウラをロードする<br>
 　　l  klein_front_subtracted.ply<br>
 　　l  klein_back_subtracted.ply<br>
+　(4) 管の始端と終端で円環が180°回転してうまくつながらないので、<br>
+　　　キャップを別スクリプトせ作成することにした。<br>
+　　python　src\create_cap_for_feedrot_klein4.py　p0.npy　p_1.npy<br>
+　　・p0.npy、p_1.npy は (1)で作られる。<br>
+　　l　cap.npy<br>
+　　surface　p　1　-1　2<br>
 　　merge<br>
-　　save klein.ply
+　　save klein4.ply
 </p>
+<img src="images/klein4.png">
 <br>
 <p>
 ユーチューブで点群が右回りか？左回りか？みたいな動画をよく目にするので作ってみた。    
