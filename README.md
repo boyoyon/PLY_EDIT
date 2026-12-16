@@ -56,6 +56,7 @@ l data\feedrot_klein.txt<br>
 　　l  data\feedrot_klein4_back.txt<br>
 　　python  src\subtract_mesh.py  klein4_back.ply  data\ball4.ply<br>
 　(3) 穴をあけたオモテとウラをロードする<br>
+　　d　all<br>
 　　l  klein_front_subtracted.ply<br>
 　　l  klein_back_subtracted.ply<br>
 　(4) 管の始端と終端で円環が180°回転してうまくつながらないので、<br>
