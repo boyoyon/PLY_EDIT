@@ -54,7 +54,7 @@ l data\feedrot_klein.txt<br>
 　　python src\subtract_mesh.py  klein4_front.ply  data\ball4.ply<br>
 　(2) 裏だけのクラインの壺を作って穴をあける<br>
 　　l  data\feedrot_klein4_back.txt<br>
-　　python  src\subtract.py  klein4_back.ply  data\ball4.ply<br>
+　　python  src\subtract_mesh.py  klein4_back.ply  data\ball4.ply<br>
 　(3) 穴をあけたオモテとウラをロードする<br>
 　　l  klein_front_subtracted.ply<br>
 　　l  klein_back_subtracted.ply<br>
