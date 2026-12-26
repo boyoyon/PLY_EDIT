@@ -1,0 +1,16 @@
+# 切頂八面体
+
+d all
+p clear
+
+polygon 6 1 -0.01
+t -np.cos(np.deg2rad(30)) 0 0 
+r 0 0 -54.74
+t -np.sin(np.deg2rad(30)) 0 0
+r 0 90 0 4
+save tmp.ply
+l tmp.ply
+r 180 0 0
+t 0 np.cos(np.deg2rad(30))*2*np.sin(np.deg2rad(54.74))*2 0
+merge
+centering
