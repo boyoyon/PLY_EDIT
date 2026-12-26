@@ -1,0 +1,51 @@
+# 切頂八面体
+
+d all
+p clear
+
+c default
+p polygon 6 1 
+p t -np.cos(np.deg2rad(30)) 0 0 
+p r 0 0 -54.74
+p t -np.sin(np.deg2rad(30)) 0 0
+-lid
+
+c pink
+p r 0 90 0
+-lid
+
+c orange
+p r 0 90 0
+-lid
+
+c yellow
+p r 0 90 0
+-lid
+
+merge
+r 180 0 0
+t 0 np.cos(np.deg2rad(30))*2*np.sin(np.deg2rad(54.74))*2 0
+
+c green
+p polygon 6 1 
+p t -np.cos(np.deg2rad(30)) 0 0 
+p r 0 0 -54.74
+p t -np.sin(np.deg2rad(30)) 0 0
+-lid
+
+c blue
+p r 0 90 0
+-lid
+
+c red
+p r 0 90 0
+-lid
+
+c white
+p r 0 90 0
+-lid
+
+merge
+
+c default
+

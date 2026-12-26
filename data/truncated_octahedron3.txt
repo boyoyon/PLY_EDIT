@@ -1,0 +1,17 @@
+# 切頂八面体
+
+d all
+p clear
+
+c default
+p polygon 6 1 
+p t -np.cos(np.deg2rad(30)) 0 0 
+p r 0 0 -54.74
+p t -np.sin(np.deg2rad(30)) 0 0
+
+POLYLINE 30 0.05
+r 0 90 0 4
+t 0 -np.cos(np.deg2rad(30))*2*np.sin(np.deg2rad(54.74)) 0
+
+r 180 0 0 2
+normals
