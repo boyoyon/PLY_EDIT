@@ -1,0 +1,13 @@
+p clear
+d all
+
+p polygon 30 1
+p s 1 1 0.75
+p t 0 0 -0.75
+p g r 45/30 0 0 s 0.9 0.9 0.9 t 0 0.01 0 30
+p2 reverse p
+surface p
+-lid 0.1 sphere
+merge
+r 0 0 180 2
+
