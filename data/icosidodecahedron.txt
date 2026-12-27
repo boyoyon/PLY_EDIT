@@ -1,0 +1,24 @@
+# 二十・十二面体 (icosidodecahedron)
+
+d all
+p clear
+
+polygon 5 1 -0.01
+r 0 180 0
+t -1 0 0
+r 0 0 63.43
+t -1 0 0
+r 0 72 0 6
+
+polygon 5 1 -0.01
+
+save tmp.ply
+
+l tmp.ply
+
+r 180 0 0
+t 0 -(1+np.cos(np.deg2rad(36)))*np.sin(np.deg2rad(63.43))*2 0
+
+merge
+
+centering
