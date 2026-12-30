@@ -1,0 +1,110 @@
+# 切頂四面体 truncated tetrahedron
+
+p clear
+d all
+
+p polygon 3 1 
+
+p r 0 -90 0
+
+c default
+-lid 
+
+c pink 
+POLYLINE 30 0.02
+
+p polygon 6 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2)) 
+
+p r 0 90+30 0
+
+p t -np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2)) 0 0
+
+p r 0 0 70.53-180
+
+p t np.cos(np.deg2rad(360/3/2)) 0 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 120 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 120 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+save tmp.ply
+
+d all
+
+p polygon 6 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2)) 
+
+#p r 0 30 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p polygon 3 1 -0.01
+
+p r 0 -90 0
+
+p t -np.cos(np.deg2rad(360/3/2)) 0 0
+
+p r 0 0 70.53
+
+p t -np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2)) 0 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 120 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 120 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+t 0 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2))*np.sin(np.deg2rad(70.53))*2 0
+
+l tmp.ply
+
+merge
+
+s 1/3.5 1/3.5 1/3.5
+
+centering
+
+normals
+
+c default
