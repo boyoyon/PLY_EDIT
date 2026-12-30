@@ -1,0 +1,51 @@
+# 切頂四面体 truncated tetrahedron
+
+p clear
+d all
+
+polygon 3 1 -0.01
+
+polygon 6 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2)) -0.01
+
+t -np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2)) 0 0
+
+r 0 0 70.53-180
+
+t np.cos(np.deg2rad(360/3/2)) 0 0
+
+r 0 120 0 3
+
+merge
+
+save tmp.ply
+
+d all
+
+polygon 6 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2)) -0.01
+
+polygon 3 1 -0.01
+
+t -np.cos(np.deg2rad(360/3/2)) 0 0
+
+r 0 0 70.53
+
+t -np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2)) 0 0
+
+r 0 120 0 3
+
+merge
+
+t 0 np.sin(np.deg2rad(360/3/2))/np.sin(np.deg2rad(360/6/2))*np.cos(np.deg2rad(360/6/2))*np.sin(np.deg2rad(70.53))*2 0
+
+l tmp.ply
+
+merge
+
+centering
+
+
+
+
+
+
+
