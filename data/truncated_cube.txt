@@ -1,0 +1,52 @@
+# 切頂立方体 truncated cube
+
+p clear
+d all
+
+polygon 8 1 -0.01
+
+polygon 3 np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+t -np.cos(np.deg2rad(360/3/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+r 0 0 -125.26
+
+t np.cos(np.deg2rad(360/8/2)) 0 0
+
+r 0 90 0 4
+
+merge
+
+r 0 45 0
+
+save tmp.ply
+
+polygon 8 1 -0.01 
+
+t np.cos(np.deg2rad(360/8/2)) 0 0
+
+r 0 0 90
+
+t np.cos(np.deg2rad(360/8/2)) 0 0
+
+r 0 90 0 4
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 np.cos(np.deg2rad(360/8/2))*2 0 
+
+merge
+
+centering
+
+
+
+
+
+
+
+
+
+

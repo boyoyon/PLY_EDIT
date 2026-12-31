@@ -1,0 +1,60 @@
+# 小菱形立方八面体 Small rhombicuboctahedron
+
+p clear
+d all
+
+polygon 4 1 -0.01
+
+r 0 45 0
+
+polygon 3 np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+t np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+r 0 0 90-35.26
+
+t 1 0 0
+
+r 0 90 0 4
+
+merge
+
+r 0 45 0
+
+polygon 4 1 -0.01
+
+t np.sqrt(2)/2 0 0
+
+r 0 0 135
+
+t -np.sqrt(2)/2 0 0
+
+merge
+
+save tmp.ply
+
+polygon 4 1 -0.01
+
+r 0 0 90
+
+t np.sqrt(2)/2+1 np.sqrt(2)/2+1 0
+
+r 0 45 0 8
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 np.sqrt(2)+2 0
+
+merge
+
+centering
+
+
+
+
+
+
+
+

@@ -1,0 +1,52 @@
+# 立方八面体 Cuboctahedron
+
+p clear
+d all
+
+polygon 4 1 -0.01
+
+polygon 3 np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+t -np.cos(np.deg2rad(360/3/2))*np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+r 0 0 -125.26
+
+t np.sqrt(2)/2 0 0 
+
+r 0 90 0 4
+
+merge
+
+save tmp.ply 
+
+polygon 4 1 -0.01
+
+r 0 45 0
+
+t -1 0 0
+
+r 0 0 -90
+
+r 0 45 0
+
+t 1/np.sqrt(2) 0 -1/np.sqrt(2)
+
+r 0 90 0 4
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 2 0
+
+merge
+
+centering
+
+
+
+
+
+
+
+
