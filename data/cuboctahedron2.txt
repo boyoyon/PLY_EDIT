@@ -1,0 +1,120 @@
+# 立方八面体 Cuboctahedron
+
+p clear
+d all
+
+p polygon 4 1
+
+p r 0 360/4/2 0
+
+c default
+-lid
+
+c pink
+POLYLINE 30 0.02
+
+p polygon 3 np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) 
+
+p r 0 -90 0
+
+p t -np.cos(np.deg2rad(360/3/2))*np.sin(np.deg2rad(360/4/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+p r 0 0 -125.26
+
+p t np.sqrt(2)/2 0 0 
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+merge
+
+save tmp.ply 
+
+p polygon 4 1
+
+p t -1 0 0
+
+p r 0 0 -90
+
+p r 0 45 0
+
+p t 1/np.sqrt(2) 0 -1/np.sqrt(2)
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+lid
+
+c pink
+POLYLINE 30 0.02
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 2 0
+
+merge
+
+centering
+
+normals
+
+c default
+
+
+
+
+
+
+
+

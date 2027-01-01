@@ -1,0 +1,202 @@
+# 大菱形立方八面体 Great rhombicuboctahedron
+
+p clear
+d all
+
+p polygon 8 1 -0.01
+
+p r 0 360/8/2 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p polygon 4 np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2)) -0.01
+
+p r 0 360/4/2 0
+
+p t -np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2)) 0 0
+
+p r 0 0 90-135
+
+p t -np.cos(np.deg2rad(360/8/2)) 0 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+r 0 360/8 0
+
+p polygon 6 np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/6/2)) -0.01
+
+p t -np.cos(np.deg2rad(360/6/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/6/2)) 0 0
+
+p r 0 0 125.26+180
+
+p t -np.cos(np.deg2rad(360/8/2)) 0 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+r 0 360/8 0
+
+save tmp.ply
+
+p polygon 8 1 -0.01
+
+p r 0 360/8/2 0
+
+p r 90 0 0
+
+p t 0 np.cos(np.deg2rad(360/8/2)) np.cos(np.deg2rad(360/8/2))
+
+p t 0 np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2))*np.sin(np.deg2rad(135-90))*2 np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2))*np.cos(np.deg2rad(90-135))*2
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+r 0 45 0
+
+p polygon 4 np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2))
+
+p r 0 360/4/2 0
+
+p r 90 0 0
+
+p t 0 np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2)) -np.cos(np.deg2rad(360/8/2))
+
+p t 0 np.cos(np.deg2rad(360/6/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/6/2))*2*np.sin(np.deg2rad(125.26)) np.cos(np.deg2rad(360/6/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/6/2))*2*np.cos(np.deg2rad(125.26))
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 90 0 
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+l tmp.ply
+
+r 180 0 0
+
+r 0 45 0
+
+t 0 np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/8/2))/np.sin(np.deg2rad(360/4/2))*np.sin(np.deg2rad(135-90))*4+np.cos(np.deg2rad(360/8/2))*2  0
+
+merge
+
+centering
+
+normals
+
+c default
