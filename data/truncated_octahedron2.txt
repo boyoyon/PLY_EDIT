@@ -1,51 +1,115 @@
-# 切頂八面体
+# 切頂八面体  truncated octahedron
 
 d all
 p clear
 
+p polygon 4 np.sin(np.deg2rad(360/6/2))/np.sin(np.deg2rad(360/4/2)) 
+
+p r 0 45 0
+
 c default
-p polygon 6 1 
-p t -np.cos(np.deg2rad(30)) 0 0 
-p r 0 0 -54.74
-p t -np.sin(np.deg2rad(30)) 0 0
--lid
+-lid 
 
 c pink
-p r 0 90 0
--lid
+POLYLINE 30 0.02
 
-c orange
-p r 0 90 0
--lid
-
-c yellow
-p r 0 90 0
--lid
-
-merge
-r 180 0 0
-t 0 np.cos(np.deg2rad(30))*2*np.sin(np.deg2rad(54.74))*2 0
-
-c green
 p polygon 6 1 
+
 p t -np.cos(np.deg2rad(30)) 0 0 
+
 p r 0 0 -54.74
+
 p t -np.sin(np.deg2rad(30)) 0 0
--lid
-
-c blue
-p r 0 90 0
--lid
-
-c red
-p r 0 90 0
--lid
-
-c white
-p r 0 90 0
--lid
-
-merge
 
 c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+merge
+
+r 0 45 0
+
+save tmp.ply
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 np.cos(np.deg2rad(360/6/2))*4*np.sin(np.deg2rad(54.74)) 0
+
+merge
+
+r 0 45 0
+
+p polygon 4 np.sin(np.deg2rad(360/6/2))/np.sin(np.deg2rad(360/4/2)) 
+
+p r 0 45 90
+
+p t np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/6/2))/np.sin(np.deg2rad(360/4/2))  np.sin(np.deg2rad(360/6/2))/np.sin(np.deg2rad(360/4/2))  -np.cos(np.deg2rad(360/4/2))*np.sin(np.deg2rad(360/6/2))/np.sin(np.deg2rad(360/4/2)) 
+
+p t np.sin(np.deg2rad(360/6/2))*np.sqrt(3)*np.cos(np.deg2rad(54.74))  np.sin(np.deg2rad(360/6/2))*np.sqrt(3)*np.sin(np.deg2rad(54.74))  -np.sin(np.deg2rad(360/6/2))
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+p r 0 90 0
+
+c default
+-lid 
+
+c pink
+POLYLINE 30 0.02
+
+merge
+
+normals
+
+c default
+
+
 
