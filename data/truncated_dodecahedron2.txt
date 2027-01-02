@@ -1,0 +1,176 @@
+# 切頂十二面体 Truncated dodecahedron
+
+p clear
+d all
+
+p polygon 10 1 -0.01
+
+c default
+-lid
+
+c pink 
+POLYLINE 30 0.02
+
+p polygon 3 np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+p r 0 -90 0
+
+p t -np.cos(np.deg2rad(360/3/2))*np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+p r 0 0 -142.62
+
+p t np.cos(np.deg2rad(360/10/2)) 0 0
+
+c default
+lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p polygon 10 1 -0.01
+
+p t np.cos(np.deg2rad(360/10/2)) 0 0
+
+p r 0 0  116.56
+
+p t -np.cos(np.deg2rad(360/10/2)) 0 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 360/10*2 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 360/10*2 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+p r 0 360/10*2 0
+
+c default
+lid
+
+c pink 
+POLYLINE 30 0.02
+
+merge
+
+r 0 -360/10/2 0
+
+p polygon 3 np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+p t 0 0 -np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2))
+
+p r 142.62+116.56-180 0 0
+
+p r 0 360/10 0
+
+p t 0 0 -np.cos(np.deg2rad(360/10/2))
+
+p t -1  np.cos(np.deg2rad(360/10/2))*np.sin(np.deg2rad(180-116.56))  -np.cos(np.deg2rad(360/10/2))*np.cos(np.deg2rad(180-116.56))
+
+c default
+-lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+-lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+-lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+-lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+p r 0 360/10*2 0 
+
+c default
+-lid
+
+#c pink 
+#POLYLINE 30 0.02
+
+save tmp.ply
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 (np.cos(np.deg2rad(360/10/2))*4-np.sin(np.deg2rad(360/10/2))*2*np.sin(np.deg2rad(360/10)))*np.sin(np.deg2rad(180-116.56)) 0
+
+merge
+
+centering
+
+normals
+
+c default

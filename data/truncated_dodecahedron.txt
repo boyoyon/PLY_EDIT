@@ -1,0 +1,58 @@
+# 切頂十二面体 Truncated dodecahedron
+
+p clear
+d all
+
+polygon 10 1 -0.01
+
+polygon 3 np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+t -np.cos(np.deg2rad(360/3/2))*np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) 0 0
+
+r 0 0 -142.62
+
+t np.cos(np.deg2rad(360/10/2)) 0 0
+
+r 0 360/10*2 0 5
+
+polygon 10 1 -0.01
+
+t np.cos(np.deg2rad(360/10/2)) 0 0
+
+r 0 0  116.56
+
+t -np.cos(np.deg2rad(360/10/2)) 0 0
+
+r 0 360/10*2 0 5
+
+merge
+
+r 0 -360/10/2 0
+
+polygon 3 np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2)) -0.01
+
+r 0 90 0
+
+t 0 0 -np.sin(np.deg2rad(360/10/2))/np.sin(np.deg2rad(360/3/2))
+
+r 142.62+116.56-180 0 0
+
+r 0 360/10 0
+
+t 0 0 -np.cos(np.deg2rad(360/10/2))
+
+t -1  np.cos(np.deg2rad(360/10/2))*np.sin(np.deg2rad(180-116.56))  -np.cos(np.deg2rad(360/10/2))*np.cos(np.deg2rad(180-116.56))
+
+r 0 360/10*2 0 5
+
+save tmp.ply
+
+l tmp.ply
+
+r 180 0 0
+
+t 0 (np.cos(np.deg2rad(360/10/2))*4-np.sin(np.deg2rad(360/10/2))*2*np.sin(np.deg2rad(360/10)))*np.sin(np.deg2rad(180-116.56)) 0
+
+merge
+
+centering
